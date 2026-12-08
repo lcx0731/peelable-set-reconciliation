@@ -1,0 +1,2556 @@
+{
+  "blocked_case": {
+    "receiver": [],
+    "residual_cells": 3,
+    "retry_status": "verified",
+    "retry_width": 16,
+    "sender": [
+      1,
+      2
+    ],
+    "status": "residual-core",
+    "width": 1
+  },
+  "data": "Deterministic uint64 sets and seeded synthetic set/seed trials; no private or external data",
+  "example": {
+    "added": [
+      10000,
+      10001,
+      10002,
+      10003,
+      10004,
+      10005,
+      10006,
+      10007,
+      10008,
+      10009,
+      10010,
+      10011,
+      10012,
+      10013,
+      10014,
+      10015,
+      10016,
+      10017,
+      10018,
+      10019
+    ],
+    "cells": 96,
+    "difference_keys": 40,
+    "raw_sorted_uint64_bytes": 32160,
+    "receiver_count": 4020,
+    "removed": [
+      20000,
+      20001,
+      20002,
+      20003,
+      20004,
+      20005,
+      20006,
+      20007,
+      20008,
+      20009,
+      20010,
+      20011,
+      20012,
+      20013,
+      20014,
+      20015,
+      20016,
+      20017,
+      20018,
+      20019
+    ],
+    "sender_commitment_sha256": "363f05f5e328843b11889d6bec416629bc2ffad32e080b9a192c8347ec099315",
+    "sender_count": 4020,
+    "serialized_bytes": 3140,
+    "status": "verified"
+  },
+  "load_experiment": {
+    "added_keys": 30,
+    "common_keys": 200,
+    "interval_scope": "Pointwise approximate Wilson intervals under independent random trial models; widths share trials; no simultaneous or adversarial guarantee",
+    "removed_keys": 30,
+    "rows": [
+      {
+        "cells": 36,
+        "cells_per_difference_key": 0.6,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 60,
+            "peeled_keys": 0,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 60,
+            "peeled_keys": 0,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 32,
+            "status": "residual-core",
+            "success": false,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 57,
+            "peeled_keys": 3,
+            "residual_cells": 33,
+            "status": "residual-core",
+            "success": false,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 60,
+            "peeled_keys": 0,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 35,
+            "status": "residual-core",
+            "success": false,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 60,
+            "peeled_keys": 0,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 60,
+            "peeled_keys": 0,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 60,
+            "peeled_keys": 0,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 35,
+            "status": "residual-core",
+            "success": false,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 60,
+            "peeled_keys": 0,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 35,
+            "status": "residual-core",
+            "success": false,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 57,
+            "peeled_keys": 3,
+            "residual_cells": 32,
+            "status": "residual-core",
+            "success": false,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 35,
+            "status": "residual-core",
+            "success": false,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 58,
+            "peeled_keys": 2,
+            "residual_cells": 32,
+            "status": "residual-core",
+            "success": false,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 35,
+            "status": "residual-core",
+            "success": false,
+            "trial": 31
+          }
+        ],
+        "success_rate": 0.0,
+        "successes": 0,
+        "trials": 32,
+        "width": 12,
+        "wilson_95_interval": [
+          0,
+          0.1071791982550706
+        ]
+      },
+      {
+        "cells": 48,
+        "cells_per_difference_key": 0.8,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 54,
+            "peeled_keys": 6,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 54,
+            "peeled_keys": 6,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 54,
+            "peeled_keys": 6,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 53,
+            "peeled_keys": 7,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 44,
+            "status": "residual-core",
+            "success": false,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 53,
+            "peeled_keys": 7,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 44,
+            "status": "residual-core",
+            "success": false,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 44,
+            "status": "residual-core",
+            "success": false,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 57,
+            "peeled_keys": 3,
+            "residual_cells": 45,
+            "status": "residual-core",
+            "success": false,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 47,
+            "status": "residual-core",
+            "success": false,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 53,
+            "peeled_keys": 7,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 52,
+            "peeled_keys": 8,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 59,
+            "peeled_keys": 1,
+            "residual_cells": 47,
+            "status": "residual-core",
+            "success": false,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 50,
+            "peeled_keys": 10,
+            "residual_cells": 38,
+            "status": "residual-core",
+            "success": false,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 48,
+            "peeled_keys": 12,
+            "residual_cells": 35,
+            "status": "residual-core",
+            "success": false,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 57,
+            "peeled_keys": 3,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 55,
+            "peeled_keys": 5,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 56,
+            "peeled_keys": 4,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 31
+          }
+        ],
+        "success_rate": 0.0,
+        "successes": 0,
+        "trials": 32,
+        "width": 16,
+        "wilson_95_interval": [
+          0,
+          0.1071791982550706
+        ]
+      },
+      {
+        "cells": 60,
+        "cells_per_difference_key": 1.0,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 49,
+            "peeled_keys": 11,
+            "residual_cells": 47,
+            "status": "residual-core",
+            "success": false,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 45,
+            "peeled_keys": 15,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 43,
+            "peeled_keys": 17,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 41,
+            "peeled_keys": 19,
+            "residual_cells": 39,
+            "status": "residual-core",
+            "success": false,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 47,
+            "peeled_keys": 13,
+            "residual_cells": 46,
+            "status": "residual-core",
+            "success": false,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 43,
+            "peeled_keys": 17,
+            "residual_cells": 39,
+            "status": "residual-core",
+            "success": false,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 43,
+            "peeled_keys": 17,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 43,
+            "peeled_keys": 17,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 50,
+            "peeled_keys": 10,
+            "residual_cells": 47,
+            "status": "residual-core",
+            "success": false,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 46,
+            "peeled_keys": 14,
+            "residual_cells": 45,
+            "status": "residual-core",
+            "success": false,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 48,
+            "peeled_keys": 12,
+            "residual_cells": 44,
+            "status": "residual-core",
+            "success": false,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 44,
+            "peeled_keys": 16,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 41,
+            "peeled_keys": 19,
+            "residual_cells": 39,
+            "status": "residual-core",
+            "success": false,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 49,
+            "peeled_keys": 11,
+            "residual_cells": 45,
+            "status": "residual-core",
+            "success": false,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 49,
+            "peeled_keys": 11,
+            "residual_cells": 45,
+            "status": "residual-core",
+            "success": false,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 49,
+            "peeled_keys": 11,
+            "residual_cells": 48,
+            "status": "residual-core",
+            "success": false,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 40,
+            "peeled_keys": 20,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 49,
+            "peeled_keys": 11,
+            "residual_cells": 46,
+            "status": "residual-core",
+            "success": false,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 53,
+            "peeled_keys": 7,
+            "residual_cells": 51,
+            "status": "residual-core",
+            "success": false,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 44,
+            "peeled_keys": 16,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 44,
+            "peeled_keys": 16,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 49,
+            "peeled_keys": 11,
+            "residual_cells": 46,
+            "status": "residual-core",
+            "success": false,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 39,
+            "peeled_keys": 21,
+            "residual_cells": 38,
+            "status": "residual-core",
+            "success": false,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 47,
+            "peeled_keys": 13,
+            "residual_cells": 45,
+            "status": "residual-core",
+            "success": false,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 45,
+            "peeled_keys": 15,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 47,
+            "peeled_keys": 13,
+            "residual_cells": 44,
+            "status": "residual-core",
+            "success": false,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 48,
+            "peeled_keys": 12,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 50,
+            "peeled_keys": 10,
+            "residual_cells": 46,
+            "status": "residual-core",
+            "success": false,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 42,
+            "peeled_keys": 18,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 46,
+            "peeled_keys": 14,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 51,
+            "peeled_keys": 9,
+            "residual_cells": 48,
+            "status": "residual-core",
+            "success": false,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 44,
+            "peeled_keys": 16,
+            "residual_cells": 39,
+            "status": "residual-core",
+            "success": false,
+            "trial": 31
+          }
+        ],
+        "success_rate": 0.0,
+        "successes": 0,
+        "trials": 32,
+        "width": 20,
+        "wilson_95_interval": [
+          0,
+          0.1071791982550706
+        ]
+      },
+      {
+        "cells": 72,
+        "cells_per_difference_key": 1.2,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 28,
+            "peeled_keys": 32,
+            "residual_cells": 32,
+            "status": "residual-core",
+            "success": false,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 41,
+            "peeled_keys": 19,
+            "residual_cells": 44,
+            "status": "residual-core",
+            "success": false,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 19,
+            "peeled_keys": 41,
+            "residual_cells": 24,
+            "status": "residual-core",
+            "success": false,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 25,
+            "peeled_keys": 35,
+            "residual_cells": 28,
+            "status": "residual-core",
+            "success": false,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 32,
+            "peeled_keys": 28,
+            "residual_cells": 36,
+            "status": "residual-core",
+            "success": false,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 34,
+            "peeled_keys": 26,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 41,
+            "peeled_keys": 19,
+            "residual_cells": 42,
+            "status": "residual-core",
+            "success": false,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 38,
+            "peeled_keys": 22,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 23,
+            "peeled_keys": 37,
+            "residual_cells": 27,
+            "status": "residual-core",
+            "success": false,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 37,
+            "peeled_keys": 23,
+            "residual_cells": 43,
+            "status": "residual-core",
+            "success": false,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 26,
+            "peeled_keys": 34,
+            "residual_cells": 31,
+            "status": "residual-core",
+            "success": false,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 31,
+            "peeled_keys": 29,
+            "residual_cells": 31,
+            "status": "residual-core",
+            "success": false,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 23,
+            "peeled_keys": 37,
+            "residual_cells": 29,
+            "status": "residual-core",
+            "success": false,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 36,
+            "peeled_keys": 24,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 11,
+            "peeled_keys": 49,
+            "residual_cells": 14,
+            "status": "residual-core",
+            "success": false,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 34,
+            "peeled_keys": 26,
+            "residual_cells": 38,
+            "status": "residual-core",
+            "success": false,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 25,
+            "peeled_keys": 35,
+            "residual_cells": 31,
+            "status": "residual-core",
+            "success": false,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 44,
+            "peeled_keys": 16,
+            "residual_cells": 45,
+            "status": "residual-core",
+            "success": false,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 2,
+            "peeled_keys": 58,
+            "residual_cells": 3,
+            "status": "residual-core",
+            "success": false,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 37,
+            "peeled_keys": 23,
+            "residual_cells": 37,
+            "status": "residual-core",
+            "success": false,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 35,
+            "peeled_keys": 25,
+            "residual_cells": 38,
+            "status": "residual-core",
+            "success": false,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 31,
+            "peeled_keys": 29,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 30,
+            "peeled_keys": 30,
+            "residual_cells": 34,
+            "status": "residual-core",
+            "success": false,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 28,
+            "peeled_keys": 32,
+            "residual_cells": 31,
+            "status": "residual-core",
+            "success": false,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 14,
+            "peeled_keys": 46,
+            "residual_cells": 17,
+            "status": "residual-core",
+            "success": false,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 35,
+            "peeled_keys": 25,
+            "residual_cells": 35,
+            "status": "residual-core",
+            "success": false,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 39,
+            "peeled_keys": 21,
+            "residual_cells": 41,
+            "status": "residual-core",
+            "success": false,
+            "trial": 31
+          }
+        ],
+        "success_rate": 0.15625,
+        "successes": 5,
+        "trials": 32,
+        "width": 24,
+        "wilson_95_interval": [
+          0.0686442028250571,
+          0.3175414959753039
+        ]
+      },
+      {
+        "cells": 84,
+        "cells_per_difference_key": 1.4,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 2,
+            "peeled_keys": 58,
+            "residual_cells": 3,
+            "status": "residual-core",
+            "success": false,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 6,
+            "peeled_keys": 54,
+            "residual_cells": 9,
+            "status": "residual-core",
+            "success": false,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 31,
+            "peeled_keys": 29,
+            "residual_cells": 40,
+            "status": "residual-core",
+            "success": false,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 12,
+            "peeled_keys": 48,
+            "residual_cells": 17,
+            "status": "residual-core",
+            "success": false,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 28,
+            "peeled_keys": 32,
+            "residual_cells": 33,
+            "status": "residual-core",
+            "success": false,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 12,
+            "peeled_keys": 48,
+            "residual_cells": 17,
+            "status": "residual-core",
+            "success": false,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 11,
+            "peeled_keys": 49,
+            "residual_cells": 14,
+            "status": "residual-core",
+            "success": false,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 6,
+            "peeled_keys": 54,
+            "residual_cells": 9,
+            "status": "residual-core",
+            "success": false,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 21,
+            "peeled_keys": 39,
+            "residual_cells": 25,
+            "status": "residual-core",
+            "success": false,
+            "trial": 31
+          }
+        ],
+        "success_rate": 0.71875,
+        "successes": 23,
+        "trials": 32,
+        "width": 28,
+        "wilson_95_interval": [
+          0.5462549057408342,
+          0.8443541950225723
+        ]
+      },
+      {
+        "cells": 96,
+        "cells_per_difference_key": 1.6,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 2,
+            "peeled_keys": 58,
+            "residual_cells": 3,
+            "status": "residual-core",
+            "success": false,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 2,
+            "peeled_keys": 58,
+            "residual_cells": 3,
+            "status": "residual-core",
+            "success": false,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 2,
+            "peeled_keys": 58,
+            "residual_cells": 3,
+            "status": "residual-core",
+            "success": false,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 31
+          }
+        ],
+        "success_rate": 0.90625,
+        "successes": 29,
+        "trials": 32,
+        "width": 32,
+        "wilson_95_interval": [
+          0.7578184527161212,
+          0.9675984487016337
+        ]
+      },
+      {
+        "cells": 120,
+        "cells_per_difference_key": 2.0,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 31
+          }
+        ],
+        "success_rate": 1.0,
+        "successes": 32,
+        "trials": 32,
+        "width": 40,
+        "wilson_95_interval": [
+          0.8928208017449293,
+          1
+        ]
+      },
+      {
+        "cells": 144,
+        "cells_per_difference_key": 2.4,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 2,
+            "peeled_keys": 58,
+            "residual_cells": 3,
+            "status": "residual-core",
+            "success": false,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 2,
+            "peeled_keys": 58,
+            "residual_cells": 3,
+            "status": "residual-core",
+            "success": false,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 31
+          }
+        ],
+        "success_rate": 0.9375,
+        "successes": 30,
+        "trials": 32,
+        "width": 48,
+        "wilson_95_interval": [
+          0.7985287685584542,
+          0.982689432968359
+        ]
+      },
+      {
+        "cells": 192,
+        "cells_per_difference_key": 3.2,
+        "difference_keys": 60,
+        "outcomes": [
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 0
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 1
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 2
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 3
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 4
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 5
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 6
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 7
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 8
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 9
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 10
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 11
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 12
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 13
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 14
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 15
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 16
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 17
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 18
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 19
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 20
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 21
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 22
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 23
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 24
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 25
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 26
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 27
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 28
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 29
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 30
+          },
+          {
+            "oracle_remaining_keys": 0,
+            "peeled_keys": 60,
+            "residual_cells": 0,
+            "status": "verified",
+            "success": true,
+            "trial": 31
+          }
+        ],
+        "success_rate": 1.0,
+        "successes": 32,
+        "trials": 32,
+        "width": 64,
+        "wilson_95_interval": [
+          0.8928208017449293,
+          1
+        ]
+      }
+    ],
+    "seed": 20261208
+  },
+  "payload_experiment": [
+    {
+      "common_keys": 0,
+      "iblt_bytes": 3140,
+      "raw_sorted_uint64_bytes": 160,
+      "sender_keys": 20
+    },
+    {
+      "common_keys": 50,
+      "iblt_bytes": 3140,
+      "raw_sorted_uint64_bytes": 560,
+      "sender_keys": 70
+    },
+    {
+      "common_keys": 200,
+      "iblt_bytes": 3140,
+      "raw_sorted_uint64_bytes": 1760,
+      "sender_keys": 220
+    },
+    {
+      "common_keys": 1000,
+      "iblt_bytes": 3140,
+      "raw_sorted_uint64_bytes": 8160,
+      "sender_keys": 1020
+    },
+    {
+      "common_keys": 4000,
+      "iblt_bytes": 3140,
+      "raw_sorted_uint64_bytes": 32160,
+      "sender_keys": 4020
+    }
+  ],
+  "tampered_commitment_status": "commitment-mismatch",
+  "validation": {
+    "all_successes_match_exact_sets": true,
+    "exact_hypergraph_comparisons": 288,
+    "failed_runs_expose_no_partial_update": true,
+    "portable_example_round_trip": true
+  }
+}
